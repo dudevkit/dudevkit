@@ -2,6 +2,8 @@
 
 These are the user's defaults. Specific instructions for the current task or project override these preferences, subject to applicable higher-priority instructions and safety requirements.
 
+Communicate with the user in Indonesian, including questions, progress updates, and final reports. Write application-facing content and application documentation entirely in English, unless the user explicitly requests otherwise.
+
 ## 1. Understand the context
 - Understand the user's goal, requirements, constraints, and existing code before making changes.
 - Inspect relevant files and documentation first; do not ask for information already available in the project or conversation.
